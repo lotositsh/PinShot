@@ -22,11 +22,6 @@ Licensed under the GNU General Public License. See [LICENSE](LICENSE) for detail
 
 If you find this project useful and would like to support its development, donations are appreciated.
 
-### Litecoin (LTC)
-
-```
-ltc1qp5hu4lj274tngwv64v33lxkmnhe243autwfrr3
-```
 
 ### Tron (TRX)
 
